@@ -1,0 +1,134 @@
+{
+  "medicines": {
+    "MED0001": {
+      "id": "MED0001",
+      "name": "Paracetamol 500mg",
+      "category": "Pain Relief",
+      "quantity": 150,
+      "price": 5.99,
+      "supplier": "PharmaCorp",
+      "expiry": "2027-06-15",
+      "description": "For fever and pain",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0002": {
+      "id": "MED0002",
+      "name": "Amoxicillin 250mg",
+      "category": "Antibiotics",
+      "quantity": 45,
+      "price": 12.5,
+      "supplier": "MediSupply",
+      "expiry": "2026-12-20",
+      "description": "Bacterial infections",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0003": {
+      "id": "MED0003",
+      "name": "Ibuprofen 400mg",
+      "category": "Pain Relief",
+      "quantity": 8,
+      "price": 8.99,
+      "supplier": "HealthPlus",
+      "expiry": "2027-03-10",
+      "description": "Anti-inflammatory",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0004": {
+      "id": "MED0004",
+      "name": "Cetirizine 10mg",
+      "category": "Allergy",
+      "quantity": 0,
+      "price": 6.75,
+      "supplier": "AllergyCare",
+      "expiry": "2026-08-30",
+      "description": "Antihistamine",
+      "added_date": "2026-07-22",
+      "status": "Out of Stock"
+    },
+    "MED0005": {
+      "id": "MED0005",
+      "name": "Metformin 500mg",
+      "category": "Diabetes",
+      "quantity": 200,
+      "price": 15.0,
+      "supplier": "DiaboCare",
+      "expiry": "2028-01-15",
+      "description": "Blood sugar control",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0006": {
+      "id": "MED0006",
+      "name": "Amlodipine 5mg",
+      "category": "Cardiac",
+      "quantity": 12,
+      "price": 18.5,
+      "supplier": "HeartMed",
+      "expiry": "2026-11-05",
+      "description": "Blood pressure",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0007": {
+      "id": "MED0007",
+      "name": "Omeprazole 20mg",
+      "category": "Gastric",
+      "quantity": 75,
+      "price": 9.99,
+      "supplier": "GastroHealth",
+      "expiry": "2027-09-20",
+      "description": "Acid reflux",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0008": {
+      "id": "MED0008",
+      "name": "Vitamin D3 1000IU",
+      "category": "Supplements",
+      "quantity": 300,
+      "price": 11.25,
+      "supplier": "VitaPlus",
+      "expiry": "2028-05-15",
+      "description": "Bone health",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0009": {
+      "id": "MED0009",
+      "name": "Insulin Glargine",
+      "category": "Diabetes",
+      "quantity": 5,
+      "price": 45.0,
+      "supplier": "DiaboCare",
+      "expiry": "2026-07-10",
+      "description": "Long-acting insulin",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    },
+    "MED0010": {
+      "id": "MED0010",
+      "name": "Salbutamol Inhaler",
+      "category": "Respiratory",
+      "quantity": 25,
+      "price": 22.0,
+      "supplier": "RespiCare",
+      "expiry": "2027-04-25",
+      "description": "Asthma relief",
+      "added_date": "2026-07-22",
+      "status": "In Stock"
+    }
+  },
+  "sales": [],
+  "prescriptions": [],
+  "suppliers": {},
+  "customers": {},
+  "users": {
+    "admin": "admin123"
+  },
+  "settings": {
+    "low_stock_threshold": 10
+  }
+}

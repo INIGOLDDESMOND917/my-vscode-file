@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Shop</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+    header { background: #333; color: #fff; padding: 15px; text-align: center; }
+    .car-list { display: flex; flex-wrap: wrap; justify-content: center; margin: 20px; }
+    .car-card { background: #fff; border: 1px solid #ddd; border-radius: 8px;
+                width: 250px; margin: 15px; padding: 15px; text-align: center; }
+    .car-card img { width: 100%; height: 150px; object-fit: cover; border-radius: 5px; }
+    .price { color: green; font-weight: bold; }
+    button { background: #007bff; color: #fff; border: none; padding: 10px 15px;
+             border-radius: 5px; cursor: pointer; }
+    button:hover { background: #0056b3; }
+    #cart { background: #fff; padding: 20px; margin: 20px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Car Shop</h1>
+    <p>Find your dream car today!</p>
+  </header>
+
+  <section class="car-list">
+    <div class="car-card">
+      <img src="https://via.placeholder.com/250x150?text=Toyota+Corolla" alt="Toyota Corolla">
+      <h3>Toyota Corolla</h3>
+      <p class="price">$15,000</p>
+      <button onclick="addToCart('Toyota Corolla', 15000)">Add to Cart</button>
+    </div>
+    <div class="car-card">
+      <img src="https://via.placeholder.com/250x150?text=Honda+Civic" alt="Honda Civic">
+      <h3>Honda Civic</h3>
+      <p class="price">$18,500</p>
+      <button onclick="addToCart('Honda Civic', 18500)">Add to Cart</button>
+    </div>
+    <div class="car-card">
+      <img src="https://via.placeholder.com/250x150?text=Ford+Mustang" alt="Ford Mustang">
+      <h3>Ford Mustang</h3>
+      <p class="price">$30,000</p>
+      <button onclick="addToCart('Ford Mustang', 30000)">Add to Cart</button>
+    </div>
+  </section>
+
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p><strong>Total:</strong> $<span id="cart-total">0</span></p>
+    <button onclick="checkout()">Checkout</button>
+  </section>
+
+  <script>
+    let cart = [];
+    function addToCart(car, price) {
+      cart.push({car, price});
+      renderCart();
+    }
+    function renderCart() {
+      const cartItems = document.getElementById('cart-items');
+      cartItems.innerHTML = '';
+      let total = 0;
+      cart.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = `${item.car} - $${item.price}`;
+        cartItems.appendChild(li);
+        total += item.price;
+      });
+      document.getElementById('cart-total').textContent = total;
+    }
+    function checkout() {
+      alert("Proceeding to checkout... (payment system not yet connected)");
+    }
+  </script>
+</body>
+</html>
